@@ -1,1 +1,1 @@
-Изменение в ветке master (строка 1)
+п»їMerged line 1 from master and feature
